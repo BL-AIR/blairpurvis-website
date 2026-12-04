@@ -1,2 +1,5 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# vCards must keep CRLF line endings (vCard 3.0 spec) - never normalise them
+*.vcf -text
